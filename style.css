@@ -1,0 +1,161 @@
+
+@font-face {
+    font-family: 'FivoSans';
+    src: url('./subset-FivoSans-Black.woff2') format('woff2'),
+        url('./subset-FivoSans-Black.woff')format ('woff'),
+        url('./subset-FivoSans-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+:root{
+    --primary-color:#ff8a7a;
+    --bg-color:#3e441d;
+    --text-color:#eff0d1;
+}
+body{
+    font-size: 16px;
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: var(--bg-color);
+}
+
+
+.btn{
+    border-style: solid;
+    border-width: 1px;
+    border-color: var(--primary-colorr);
+    background-color: var(--primary-color);
+    padding:0.625rem 1.875rem;
+    border-radius: 6.25rem;
+    font-weight: 600;
+    margin-top: 1.875rem;
+    display: inline-block;
+    letter-spacing: 0.025rem;
+}
+
+.btn:hover {
+  background-color: var(--bg-color);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+body {
+font-family: "inter", sans-serif;
+background-color: var(--bg-color);
+color: var(--primary-color);
+}
+
+h1 {
+    font-family: "FivoSans", sans-serif;
+    font-weight: 900;
+    font-size:6.875rem;
+    color: var(--text-color);
+}
+p{
+    
+    width: 40%;
+    margin-top: 0.313rem;
+    color: var(--text-color);
+}
+img{
+    width: 100%;
+}
+
+
+.logo{
+   width: 11.25rem;
+    
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.625rem 0;
+}
+
+.hero{
+width: 100%;
+min-height: 100vh;
+background-image: url(BG-Desktop-V1.webp);
+background-position: center;
+background-size: cover;
+background-color: var(--bg-color);
+padding: 1.875rem 8%;
+}
+
+.content{
+    margin: 15% 0 0;
+    width: 100%;
+    animation: page-load 1s ease-in;
+}
+
+
+@keyframes page-load {
+    0%{
+opacity: 0;
+    }
+
+    100%{
+opacity: 100%;
+    }
+}
+
+    
+
+
+@media only screen and (max-width: 900px) {
+  h1{
+    font-size: 5.625rem;
+  }
+         p{
+    
+    width:70%;
+    font-size: 1rem;
+}
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+h1 {
+    font-size: 3.438rem;
+ 
+        }
+
+        p{
+    
+    width: 100%;
+    font-size: 1rem;
+}
+.logo{
+    width: 7.5;
+}
+
+.hero{
+    background-image: url(/IMAGES/BG-IPHONE.png);
+    height: 100vh;
+    padding: 0 4%;
+}
+h1{
+    margin-top: 6.25rem;
+}
+a {font-size: 0.875rem;
+letter-spacing: 0;
+}
+nav{
+    
+    padding: 1.875rem 0;
+}
+.btn{
+    margin-top: 20px;
+}
+
+}
